@@ -1,0 +1,6 @@
+@BancoContactar.Presentation_HostAddress = http://localhost:5273
+
+GET {{BancoContactar.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
